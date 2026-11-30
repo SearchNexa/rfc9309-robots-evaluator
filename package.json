@@ -1,0 +1,28 @@
+﻿{
+  "name": "rfc9309-robots-evaluator",
+  "version": "1.0.0",
+  "description": "Lightweight dependency-free robots.txt evaluator for technical SEO and JavaScript workflows.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js",
+    "example": "node examples.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SearchNexa/rfc9309-robots-evaluator.git"
+  },
+  "homepage": "https://github.com/SearchNexa/rfc9309-robots-evaluator#readme",
+  "bugs": {
+    "url": "https://github.com/SearchNexa/rfc9309-robots-evaluator/issues"
+  },
+  "keywords": [
+    "robots.txt",
+    "rfc9309",
+    "seo",
+    "technical-seo",
+    "crawler",
+    "wordpress"
+  ],
+  "license": "MIT",
+  "author": "SearchNexa"
+}
